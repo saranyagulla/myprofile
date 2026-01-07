@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<!-- BEAUTIFUL + EASY TO UNDERSTAND PORTFOLIO (WITH EDUCATION) -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gulla Saranya | Portfolio</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(120deg, #020617, #0f172a);
+      color: #e5e7eb;
+    }
+
+    /* NAVBAR */
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      padding: 15px 10%;
+      background: rgba(2, 6, 23, 0.9);
+    }
+
+    header h1 {
+      color: #38bdf8;
+      display: inline-block;
+    }
+
+    nav { float: right; }
+
+    nav a {
+      color: #cbd5f5;
+      margin-left: 20px;
+      text-decoration: none;
+    }
+
+    nav a:hover { color: #38bdf8; }
+
+    section {
+      padding: 100px 10%;
+    }
+
+    .title {
+      font-size: 32px;
+      margin-bottom: 25px;
+      text-align: center;
+    }
+
+    .title span { color: #38bdf8; }
+
+    /* HERO */
+    #home {
+      height: 100vh;
+      display: flex;
+      align-items: center;
+    }
+
+    #home h2 { font-size: 45px; margin-bottom: 15px; }
+
+    #home p { max-width: 500px; color: #cbd5f5; }
+
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 28px;
+      background: #38bdf8;
+      color: #020617;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .btn:hover { background: #0ea5e9; }
+
+    /* ABOUT */
+    .about p {
+      max-width: 800px;
+      margin: auto;
+      text-align: center;
+      color: #cbd5f5;
+    }
+
+    /* SKILLS */
+    .skills {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 20px;
+    }
+
+    .skill {
+      background: #020617;
+      padding: 18px;
+      border-radius: 12px;
+      text-align: center;
+    }
+
+    /* CARD */
+    .card {
+      background: #020617;
+      padding: 25px;
+      border-radius: 15px;
+      margin-bottom: 20px;
+    }
+
+    .card h3 { color: #38bdf8; margin-bottom: 10px; }
+    .card p { color: #cbd5f5; }
+
+    /* CONTACT */
+    .contact { text-align: center; }
+
+    .contact a {
+      color: #38bdf8;
+      text-decoration: none;
+      margin: 0 10px;
+    }
+
+    footer {
+      background: #020617;
+      text-align: center;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header>
+  <h1>Saranya</h1>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section id="home">
+  <div>
+    <h2>Hello, I'm <span style="color:#38bdf8">Gulla Saranya</span></h2>
+    <p>Electrical & Electronics Engineering graduate passionate about Java, Web Development, Salesforce, and real-world projects.</p>
+    <a class="btn" href="https://drive.google.com/file/d/1war-9QXOKasAOWP3-d5ulPNBVYK6MWDG/view" target="_blank">View Certificates</a>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="about">
+  <h2 class="title">About <span>Me</span></h2>
+  <p>I am a motivated engineering graduate with internship experience in Salesforce, VLSI design, and electrical systems. I enjoy learning new technologies and building clean, meaningful solutions.</p>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <h2 class="title">My <span>Education</span></h2>
+
+  <div class="card">
+    <h3>B.Tech – Electrical & Electronics Engineering</h3>
+    <p>Maharaj Vijayaram Gajapathi Raj College of Engineering</p>
+    <p>2021 – 2025 | CGPA: 6.86</p>
+  </div>
+
+  <div class="card">
+    <h3>Intermediate</h3>
+    <p>Sri Chaitanya Junior College</p>
+    <p>2021 | Percentage: 91.3%</p>
+  </div>
+
+  <div class="card">
+    <h3>Matriculation</h3>
+    <p>Sri Chaitanya EM School</p>
+    <p>2019 | CGPA: 9.7</p>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <h2 class="title">My <span>Skills</span></h2>
+  <div class="skills">
+    <div class="skill">Java</div>
+    <div class="skill">C</div>
+    <div class="skill">HTML</div>
+    <div class="skill">CSS</div>
+    <div class="skill">JavaScript</div>
+    <div class="skill">MySQL</div>
+    <div class="skill">Salesforce</div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <h2 class="title">Work <span>Experience</span></h2>
+
+  <div class="card">
+    <h3>Salesforce Intern – SmartInternz</h3>
+    <p>Worked on Apex programming, automation tools, and Salesforce fundamentals.</p>
+  </div>
+
+  <div class="card">
+    <h3>Electrical Intern – MVK Transformers</h3>
+    <p>Hands-on experience with transformer testing, servicing, and maintenance.</p>
+  </div>
+
+  <div class="card">
+    <h3>VLSI Intern – Apsis Solutions</h3>
+    <p>Designed and simulated digital systems like sequence detector and controller.</p>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <h2 class="title">My <span>Projects</span></h2>
+
+  <div class="card">
+    <h3>IoT Based Forest Fire Detection</h3>
+    <p>Sensor-based system using GSM alerts to detect forest fires early.</p>
+  </div>
+
+  <div class="card">
+    <h3>Brain Tumor Detection Using CNN</h3>
+    <p>Deep learning project to classify brain tumors from MRI images.</p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+  <h2 class="title">Contact <span>Me</span></h2>
+  <p>Email: saranyagulla@gmail.com</p>
+  <p>Phone: +91 8328199939</p>
+  <p>
+    <a href="https://www.linkedin.com/in/gulla-saranya-5ab0a3252" target="_blank">LinkedIn</a> |
+    <a href="https://github.com/saranyagulla" target="_blank">GitHub</a>
+  </p>
+</section>
+
+<footer>
+  <p>© 2026 Gulla Saranya | Portfolio</p>
+</footer>
+
+</body>
+</html>
